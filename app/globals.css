@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4efe4;
+  --foreground: #1b2430;
+  --ink: #1b2430;
+  --ink-strong: #121926;
+  --muted-ink: #526071;
+  --panel: #f7f4ee;
+  --line: rgba(38, 54, 79, 0.12);
+  --line-soft: rgba(38, 54, 79, 0.08);
+  --ring: rgba(62, 96, 158, 0.36);
+
+  --accent-blue: #5d8fd8;
+  --accent-blue-strong: #365b98;
+  --accent-gold: #e7b559;
+  --accent-purple: #8b7bd1;
+  --accent-purple-strong: #6453a7;
+  --accent-green: #5a9b75;
+  --accent-coral: #d3664a;
+
+  --success: #5a9b75;
+  --success-strong: #397252;
+  --warning: #e7b559;
+  --warning-strong: #9c6f1f;
+  --weak: #e38b4b;
+  --weak-strong: #a95f24;
+  --danger: #d3664a;
+  --danger-strong: #9d432c;
+
+  --badge-blue: rgba(93, 143, 216, 0.15);
+  --badge-blue-ink: #365b98;
+  --badge-green: rgba(90, 155, 117, 0.16);
+  --badge-green-ink: #2f684a;
+  --badge-yellow: rgba(231, 181, 89, 0.2);
+  --badge-yellow-ink: #8c601a;
+  --badge-orange: rgba(227, 139, 75, 0.18);
+  --badge-orange-ink: #8c4e18;
+  --badge-red: rgba(211, 102, 74, 0.16);
+  --badge-red-ink: #933f2b;
+
+  --apa-author-bg: rgba(93, 143, 216, 0.16);
+  --apa-author-ink: #365b98;
+  --apa-author-ring: rgba(93, 143, 216, 0.28);
+  --apa-year-bg: rgba(231, 181, 89, 0.24);
+  --apa-year-ink: #8c601a;
+  --apa-year-ring: rgba(231, 181, 89, 0.34);
+  --apa-title-bg: rgba(90, 155, 117, 0.18);
+  --apa-title-ink: #2f684a;
+  --apa-title-ring: rgba(90, 155, 117, 0.3);
+  --apa-source-bg: rgba(139, 123, 209, 0.18);
+  --apa-source-ink: #5d4e99;
+  --apa-source-ring: rgba(139, 123, 209, 0.28);
+  --apa-detail-bg: rgba(211, 102, 74, 0.18);
+  --apa-detail-ink: #9d432c;
+  --apa-detail-ring: rgba(211, 102, 74, 0.3);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(93, 143, 216, 0.18), transparent 32%),
+    radial-gradient(circle at 85% 18%, rgba(231, 181, 89, 0.18), transparent 26%),
+    linear-gradient(180deg, #f4efe4 0%, #eef3fb 52%, #fbfcff 100%);
+  color: var(--foreground);
+  font-family: var(--font-manrope), sans-serif;
+}
+
+::selection {
+  background: rgba(93, 143, 216, 0.22);
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: var(--font-fraunces), serif;
+}
